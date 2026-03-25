@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pdf
+run_gui.log
+kompsat_settings.ini
+L3A_*/
+남한산성/
+.vscode/
+*.qml
